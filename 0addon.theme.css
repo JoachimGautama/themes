@@ -1,81 +1,12 @@
 /**
  * @name         AW add-on GJX
+ * @version      1.1.0
  * @description  personal add-on for lolpowerluke's AlanWalker theme.
  * @author       JVY
- * @version      1.1.02
- * @source       https://github.com/lolpowerluke/bd-themes/blob/main/AlanWalkerTheme/alanWalker.theme.css
- * @website      https://github.com/lolpowerluke
+ * @source       https://github.com/JoachimGautama/themes/blob/main/0addon.theme.css
 */
 
-/*Imports*/
-/*USRBG*/
-@import url("https://lolpowerluke.github.io/bd-themes/USRBG.css");
-/*User Settings*/
-@import url("https://lolpowerluke.github.io/bd-themes/AlanWalkerTheme/userSetting.css");
-@import url("https://mwittrien.github.io/BetterDiscordAddons/Themes/_res/SettingsIcons.css"); /*Thanks to DevilBro for letting me use this*/
-/*Popouts*/
-@import url("https://lolpowerluke.github.io/bd-themes/AlanWalkerTheme/old/popouts.css");
-@import url("https://lolpowerluke.github.io/bd-themes/AlanWalkerTheme/userPopouts/bigUserPopout.css");
-@import url("https://lolpowerluke.github.io/bd-themes/AlanWalkerTheme/userPopouts/smallUserPopout.css");
-@import url("https://maendisease.github.io/BetterDiscordStuff/css/bearableInbox.css"); /*Thanks to Disease for creating this*/
-/*Embeds*/
-@import url("https://lolpowerluke.github.io/bd-themes/AlanWalkerTheme/old/embeds.css");
-/*Seperators*/
-@import url("https://lolpowerluke.github.io/bd-themes/AlanWalkerTheme/old/separators.css");
-/*Buttons*/
-@import url("https://lolpowerluke.github.io/bd-themes/AlanWalkerTheme/old/buttons.css");
-/*Scrollbar*/
-@import url("https://lolpowerluke.github.io/bd-themes/AlanWalkerTheme/scrollbar.css");
-/*Plugin compatibility*/
-@import url("https://lolpowerluke.github.io/bd-themes/AlanWalkerTheme/plugins.css");
-@import url("https://lolpowerluke.github.io/bd-themes/AlanWalkerTheme/old/plugins.css");
-/*Server bar*/
-@import url("https://lolpowerluke.github.io/bd-themes/AlanWalkerTheme/old/serverList.css");
-/*Message bar*/
-@import url("https://lolpowerluke.github.io/bd-themes/AlanWalkerTheme/old/ConsistantChatbar.css"); /*Thanks to dablulite for creating this*/
-/*Trivia*/
-@import url("https://lolpowerluke.github.io/bd-themes/AlanWalkerTheme/old/trivia.css");
-@import url("https://lolpowerluke.github.io/bd-themes/AlanWalkerTheme/old/trivia/friendListPlayingCards.css");
-@import url("https://lolpowerluke.github.io/bd-themes/AlanWalkerTheme/trivia/streamerMode.css");
-@import url("https://lolpowerluke.github.io/bd-themes/AlanWalkerTheme/trivia/dmSideUserPanel.css");
-@import url("https://lolpowerluke.github.io/bd-themes/AlanWalkerTheme/trivia/guildUserButtons.css");
-@import url("https://lolpowerluke.github.io/bd-themes/AlanWalkerTheme/trivia/memberList.css");
-/*Other Stuff*/
-@import url("https://lolpowerluke.github.io/bd-themes/AlanWalkerTheme/version.css");
-@import url("https://lolpowerluke.github.io/bd-themes/AlanWalkerTheme/serverChannels.css");
-@import url("https://lolpowerluke.github.io/smallDMchannelList/smallDMchannelList.css");
-@import url("https://lolpowerluke.github.io/bd-themes/AlanWalkerTheme/old/statusPicker.css");
-/*Work in Progress*/
-@import url("https://lolpowerluke.github.io/bd-themes/AlanWalkerTheme/WIP.css");
-/*Snippets*/
-@import url("https://maendisease.github.io/BetterDiscordStuff/css/bettterInvites.css"); /*Thanks to Disease for creating this*/
-@import url("https://lolpowerluke.github.io/bd-themes/AlanWalkerTheme/old/audioFileRedesign.css"); /*Thanks to davart154 for creating this*/
-
-/*Imports*/
-/*Popouts*/
-@import url("https://lolpowerluke.github.io/bd-themes/AlanWalkerTheme/visual-refresh/popouts.css");
-/*Embeds*/
-@import url("https://lolpowerluke.github.io/bd-themes/AlanWalkerTheme/visual-refresh/embeds.css");
-/*Seperators*/
-@import url("https://lolpowerluke.github.io/bd-themes/AlanWalkerTheme/visual-refresh/separators.css");
-/*Buttons*/
-@import url("https://lolpowerluke.github.io/bd-themes/AlanWalkerTheme/visual-refresh/buttons.css");
-/*Plugin compatibility*/
-@import url("https://lolpowerluke.github.io/bd-themes/AlanWalkerTheme/visual-refresh/plugins.css");
-/*Server bar*/
-@import url("https://lolpowerluke.github.io/bd-themes/AlanWalkerTheme/visual-refresh/serverList.css");
-/*Message bar*/
-@import url("https://lolpowerluke.github.io/bd-themes/AlanWalkerTheme/visual-refresh/ConsistantChatbar.css"); /*Thanks to dablulite for creating this*/
-/*Trivia*/
-@import url("https://lolpowerluke.github.io/bd-themes/AlanWalkerTheme/visual-refresh/trivia.css");
-@import url("https://lolpowerluke.github.io/bd-themes/AlanWalkerTheme/visual-refresh/trivia/friendListPlayingCards.css");
-@import url("https://lolpowerluke.github.io/bd-themes/AlanWalkerTheme/visual-refresh/trivia/transparency.css");
-@import url("https://lolpowerluke.github.io/bd-themes/AlanWalkerTheme/visual-refresh/trivia/panels.css");
-@import url("https://lolpowerluke.github.io/bd-themes/AlanWalkerTheme/visual-refresh/trivia/oldChatbar.css"); /* Thanks to davart154 for creating this */
-/*Other Stuff*/
-@import url("https://lolpowerluke.github.io/bd-themes/AlanWalkerTheme/visual-refresh/statusPicker.css");
-/*Snippets*/
-@import url("https://lolpowerluke.github.io/bd-themes/AlanWalkerTheme/visual-refresh/audioFileRedesign.css"); /*Thanks to davart154 for creating this*/
+@import url("https://fonts.googleapis.com/css2?family=Jim+Nightshade&display=swap");
 
 .theme-midnight,
 .theme-dark,
@@ -86,12 +17,17 @@
 :root.theme-midnight,
 :root.theme-dark :root.theme-onyx,
 :root {
+  /* font */
+  --font-family: "Jim Nightshade";
+
   /*title bar*/
-  --title-bar-color: rgb(28, 133, 2) !important;
+  --title-bar-color: var(--chat-header-name-color) !important;
   --chat-header-name-color: rgb(35, 175, 0) !important;
 
   /*Theme Dependent Stuff*/
   --title-bar-content: "GJX_JVY" !important;
+  /* nav buttons CEASE */
+  --title-bar-lead-display: none;
   /* header */
   /* background picture */
   --main-background: url("https://i.imgur.com/pbKjJeR.png") center right
@@ -200,9 +136,11 @@
   --typing-border: rgb(122, 122, 122) !important;
   --border-zoom: rgb(121, 121, 121) !important;
   --back-activity-panels: rgb(91, 65, 112) !important;
-  --back-gradient-opacity: 1 !important;
-  --back-gradient-top: 56, 1, 82 !important;
-  --back-gradient-bottom: 0, 40, 0 !important;
+
+  /*background gradient here*/
+  --back-gradient-opacity: 0.85 !important;
+  --back-gradient-top: 102, 0, 102 !important;
+  --back-gradient-bottom: 0, 60, 0 !important;
   --profile-gradient-button-color: rgba(47, 2, 90, 0.829) !important;
 
   /*menu*/
@@ -263,13 +201,47 @@
 
 /* home button for friends list */
 .childWrapper__6e9f8 > svg {
+  mask: unset !important;
   -webkit-mask: unset !important;
   background-image: var(--home-button-background) !important;
-  background-position: -7px -7px !important;
+  background-position: 2px 0px !important;
   background-size: 45px 45px !important;
   background-color: transparent !important;
 }
 
+/* bg selected DM this code mirrors the current DM chat background picture */
+/* #app-mount .wrapper__2ea32.modeSelected__2ea32 .link__2ea32,
+#app-mount .channel__972a0 .selected_bf202d {
+  position: relative;
+  background: none !important;
+  background-color: transparent;
+
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: var(--back-selected-dm-pic);
+    background-size: cover;
+    background-position: var(--back-pos-dm);
+    transform: rotate(180deg);
+    z-index: -1;
+  }
+
+  .name__2ea32,
+  .subText__20a53,
+  .name__20a53 {
+    color: var(--dm-selected-color);
+  }
+} */
+
 .embedFull_b0068a {
   border-color: #802b8c !important;
+}
+
+.bar_c38106.show_c38106 + .appAsidePanelWrapper_a3002d .bar_c38106 {
+  display: none;
+}
+
+.bar_c38106:not(.show_c38106):has(+ .appAsidePanelWrapper_a3002d) {
+  display: none;
 }
