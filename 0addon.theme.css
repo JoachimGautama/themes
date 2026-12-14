@@ -7,6 +7,9 @@
 */
 
 @import url("https://fonts.googleapis.com/css2?family=Jim+Nightshade&display=swap");
+* @source       https://github.com/JoachimGautama/themes/blob/main/0addon.theme.css
+*/
+
 
 .theme-midnight,
 .theme-dark,
@@ -210,7 +213,8 @@
 }
 
 /* bg selected DM this code mirrors the current DM chat background picture */
-/* #app-mount .wrapper__2ea32.modeSelected__2ea32 .link__2ea32,
+/*
+#app-mount .wrapper__2ea32.modeSelected__2ea32 .link__2ea32,
 #app-mount .channel__972a0 .selected_bf202d {
   position: relative;
   background: none !important;
@@ -218,7 +222,7 @@
 
   &::before {
     content: "";
-    position: absolute;
+    position: absolute; 
     inset: 0;
     background: var(--back-selected-dm-pic);
     background-size: cover;
@@ -232,7 +236,8 @@
   .name__20a53 {
     color: var(--dm-selected-color);
   }
-} */
+}
+*/
 
 .embedFull_b0068a {
   border-color: #802b8c !important;
