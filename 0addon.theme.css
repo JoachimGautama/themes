@@ -1,6 +1,6 @@
 /**
  * @name         AW add-on GJX
- * @version      1.2.0
+ * @version      1.2.1
  * @description  personal add-on for lolpowerluke's AlanWalker theme.
  * @author       JVY
  * @source       https://github.com/JoachimGautama/themes/blob/main/0addon.theme.css
@@ -18,7 +18,7 @@
 :root.theme-dark :root.theme-onyx,
 :root {
   /* font */
-  --font-family: "Jim Nightshade";
+  --font-family: "Jim Nightshade" !important;
 
   /*title bar*/
   --title-bar-color: var(--chat-header-name-color) !important;
